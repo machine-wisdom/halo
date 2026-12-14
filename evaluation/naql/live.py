@@ -50,6 +50,29 @@ def chat_endpoint(base):
     return url._replace(path=path + "/chat/completions").geturl()
 
 
+
+class ContextLimitError(OSError):
+    """The frozen model window left no room for this caption turn."""
+
+
+def context_limit_response(body):
+    try:
+        error = json.loads(body)["error"]
+    except (ValueError, TypeError, KeyError):
+        return False
+    if not isinstance(error, dict):
+        return False
+    message = error.get("message")
+    return (
+        error.get("code") == 400
+        and error.get("type") == "BadRequestError"
+        and error.get("param") == "input_tokens"
+        and isinstance(message, str)
+        and message.startswith("This model's maximum context length is ")
+        and "input tokens, which exceeds this limit even without any output tokens." in message
+    )
+
+
 def transport(endpoint):
     def send(payload):
         request = Request(
@@ -61,8 +84,16 @@ def transport(endpoint):
             with urlopen(request, timeout=300) as response:
                 return json.load(response)
         except HTTPError as error:
-            with error:
-                raise RuntimeError(f"vLLM returned HTTP {error.code}") from error
+            try:
+                with error:
+                    body = error.read(16_384) if error.code == 400 else b""
+            except OSError as read_error:
+                raise RuntimeError("Could not read the vLLM error response") from read_error
+            if context_limit_response(body):
+                raise ContextLimitError("vLLM rejected the caption turn at its context limit") from error
+            raise RuntimeError(f"vLLM returned HTTP {error.code}") from error
+        except OSError as error:
+            raise RuntimeError("The vLLM request failed in transport") from error
 
     return send
 
@@ -129,11 +160,15 @@ def replay_passage(index, row, send, model, tools, seed):
         return saved["words"]
 
     def translate(messages):
-        reply = send({
-            "model": model, "seed": seed, "temperature": 0, "max_tokens": 1024,
-            "chat_template_kwargs": {"enable_thinking": False},
-            "tools": tools, "tool_choice": "auto", "messages": messages,
-        })
+        try:
+            reply = send({
+                "model": model, "seed": seed, "temperature": 0, "max_tokens": 1024,
+                "chat_template_kwargs": {"enable_thinking": False},
+                "tools": tools, "tool_choice": "auto", "messages": messages,
+            })
+        except ContextLimitError:
+            finishes["context_limit"] += 1
+            raise
         if reply["model"] != model:
             raise ValueError("vLLM response did not bind the requested model alias")
         choice, = reply["choices"]
@@ -194,7 +229,10 @@ def generate(timed, source_path, server_url, model, seed, jobs):
 
     return events, {
         "concurrency": jobs,
-        "request_finishes": dict(sorted(finishes.items())),
+        "request_finishes": {
+            finish: count for finish, count in sorted(finishes.items()) if finish != "context_limit"
+        },
+        "context_limit_hold_count": finishes["context_limit"],
         "quran_display_withheld_count": quran_display_withheld_count,
         "source_index_sha256": index.digest,
         "source_index_mode": index_mode,
