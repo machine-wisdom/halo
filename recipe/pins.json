@@ -1,0 +1,28 @@
+{
+  "a02_experiment_sha256": "9969b5a978b035278696eca2783b3d1d1fd351a231fb5b8b8ca7eb2399111a71",
+  "attempt_limit": 60,
+  "chat_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "fit_commit": "56369604958b72cae264854e6f6b5bb9f92267a4",
+  "halo_revision": "d18283633f241412d888c2d9a3c3858698be38bd",
+  "historical_adapter_sha256": "be6c972f7d60eb62bf768d6b0da0074c1cca7e1c83400f7a700fc3d0c67bbc4e",
+  "model": "Qwen/Qwen3.5-9B",
+  "model_config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+  "model_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "native_worker_sha256": "ab330ac785c7fea248ed9e50db822d6537504263c3d6181323309379224b3914",
+  "pool_sha256": "13fcdb485c59e3e0ccf587bc0b8c3c1093f26f61855cb846a0fecfee3ae8723f",
+  "probe_sha256": "11c005914c13b97837156209103f878e99caecc0e1f8939d9d7393f485f4b580",
+  "reward_sha256": "38e0fa253d785dea824a287b6e774639f3fee4ea7c592e560c7dffba6c7eae86",
+  "schedule_sha256": "812880295801fe993c2ffab1623e9beaf2c087b9da6cd6c01bb7fa997c0ecfda",
+  "seed": 20261208,
+  "source_index_sha256": "5ccd2e8721d849356fd5aecc04f29040368a7487868c727ecdd6da7e3a110ea7",
+  "target": 30,
+  "trainer_code_sha256": "c24ed113188c9361f08a580efc898023c5d6c6ac014d0bc86fbd2f259494a99f",
+  "training_rows": 6646,
+  "vllm": "0.32.0",
+  "weight_sha256s": {
+    "model.safetensors-00001-of-00004.safetensors": "db6f444b43d318c92f360a13a25561a6a65b10c0631b8ed305a426dbaa6c380e",
+    "model.safetensors-00002-of-00004.safetensors": "31c7d7e2dd5d207840b31cc59083c8f4c4718959149e0358c0364052bb9a0330",
+    "model.safetensors-00003-of-00004.safetensors": "7ec36ba3a4176a44c3c0876ad80c56a2f70c84bf008d82e9501df642f17dadec",
+    "model.safetensors-00004-of-00004.safetensors": "b62b0c4cd7e44edee103ee8f4fe225f246d5e768e07bfd5f25b63a8aa1fdd0c6"
+  }
+}

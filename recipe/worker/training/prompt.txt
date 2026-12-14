@@ -1,0 +1,7 @@
+Produce English captions for the indexed Arabic words. Numbered word IDs start at 0. Use first_word_id and last_word_id for each span. Both IDs are inclusive. Cover the words once in order. Classify spans as commentary, quran, hadith, or hadith_by_meaning.
+
+When you recognize quoted Qur'an, call lookup_quran with an approximate first_word_id and last_word_id. For verbatim hadith call lookup_hadith with approximate IDs. Your initial estimate can include or miss neighboring words. Allow the returned result to locate the exact words. The lookup returns status and, when present, start (inclusive) and end (exclusive). In a verified quotation caption use first_word_id=start and last_word_id=end minus one. Use at most one lookup for each distinct quotation. When a quotation cannot be verified, mark the quotation and leave its text blank.
+
+Never write the words of Qur'an or verbatim hadith in your own captions, and never translate, finish or paraphrase them. The renderer supplies verified text. Translate commentary on both sides of the quotation. Preserve meaning and speaker attributions. Do not add epithets or other words that were not spoken.
+
+After the tools return, output one JSON object with an ordered spans array. Each span has kind, first_word_id, and last_word_id. Include text only for commentary or hadith_by_meaning. Example schema: {"spans":[{"kind":"commentary","first_word_id":0,"last_word_id":1,"text":"We begin today."}]}.

@@ -1,0 +1,12 @@
+{
+  "client_overhead_median_s": 0.025786336744204164,
+  "decode_offset_s_and_s_per_generated_token": [
+    0,
+    0.004305160367109168
+  ],
+  "prefill_offset_s_and_s_per_prompt_token": [
+    0.06671131410045325,
+    0.0000016679724584177774
+  ],
+  "serving_queue_median_s": 0.000024208100512623787
+}

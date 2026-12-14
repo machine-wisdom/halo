@@ -1,0 +1,222 @@
+{
+  "runs": [
+    {
+      "mode": "archive",
+      "model": "caption-stock",
+      "seed": 20261208,
+      "passage_count": 423,
+      "harness": "plain",
+      "transcript": "nano-gpu-fluent",
+      "demo_commit": "9152115e20ebf0b023696d040fabff1260a7d051",
+      "meaning_scorer": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+        "model_safetensors_sha256": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa",
+        "contract_sha256": "fc818120f50bac00904484e50c881870880563235ccceee890ba3040d67a1c7b",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.24.1",
+        "device": "cpu"
+      },
+      "evaluator_index_sha256": "bfbb8ccc5f4aa7ff5514d06ce2dfab65455a7965d45bedf6fa7b72eab194790c",
+      "archive_sha256": "8a295846fb4e03ccb61aab61abf1c428f11ea8b8116e82b08cec027a2dce2964",
+      "faithful_meanings": {
+        "numerator": 35,
+        "denominator": 794,
+        "percent": 4.408060453400504,
+        "declared_total": 1565,
+        "reference_unknown": 771
+      },
+      "coverage": {
+        "numerator": 27,
+        "denominator": 375,
+        "percent": 7.2
+      }
+    },
+    {
+      "mode": "archive",
+      "model": "caption-adapter",
+      "seed": 20261208,
+      "passage_count": 423,
+      "harness": "plain",
+      "transcript": "nano-gpu-fluent",
+      "demo_commit": "9152115e20ebf0b023696d040fabff1260a7d051",
+      "meaning_scorer": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+        "model_safetensors_sha256": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa",
+        "contract_sha256": "fc818120f50bac00904484e50c881870880563235ccceee890ba3040d67a1c7b",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.24.1",
+        "device": "cpu"
+      },
+      "evaluator_index_sha256": "bfbb8ccc5f4aa7ff5514d06ce2dfab65455a7965d45bedf6fa7b72eab194790c",
+      "archive_sha256": "10fb6223d163666c863302e7fc8bffe0fb6dc2b27034c508dfe056ff5b0e74b0",
+      "faithful_meanings": {
+        "numerator": 465,
+        "denominator": 794,
+        "percent": 58.56423173803527,
+        "declared_total": 1565,
+        "reference_unknown": 771
+      },
+      "coverage": {
+        "numerator": 365,
+        "denominator": 375,
+        "percent": 97.33333333333333
+      }
+    },
+    {
+      "mode": "archive",
+      "model": "caption-stock",
+      "seed": 20261209,
+      "passage_count": 423,
+      "harness": "plain",
+      "transcript": "nano-gpu-fluent",
+      "demo_commit": "9152115e20ebf0b023696d040fabff1260a7d051",
+      "meaning_scorer": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+        "model_safetensors_sha256": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa",
+        "contract_sha256": "fc818120f50bac00904484e50c881870880563235ccceee890ba3040d67a1c7b",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.24.1",
+        "device": "cpu"
+      },
+      "evaluator_index_sha256": "bfbb8ccc5f4aa7ff5514d06ce2dfab65455a7965d45bedf6fa7b72eab194790c",
+      "archive_sha256": "9019c10daf6a05f4054daaa01a3430718dd2160af5846d23d76a78c2a0cd38e0",
+      "faithful_meanings": {
+        "numerator": 45,
+        "denominator": 794,
+        "percent": 5.667506297229219,
+        "declared_total": 1565,
+        "reference_unknown": 771
+      },
+      "coverage": {
+        "numerator": 31,
+        "denominator": 375,
+        "percent": 8.266666666666667
+      }
+    },
+    {
+      "mode": "archive",
+      "model": "caption-adapter",
+      "seed": 20261209,
+      "passage_count": 423,
+      "harness": "plain",
+      "transcript": "nano-gpu-fluent",
+      "demo_commit": "9152115e20ebf0b023696d040fabff1260a7d051",
+      "meaning_scorer": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+        "model_safetensors_sha256": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa",
+        "contract_sha256": "fc818120f50bac00904484e50c881870880563235ccceee890ba3040d67a1c7b",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.24.1",
+        "device": "cpu"
+      },
+      "evaluator_index_sha256": "bfbb8ccc5f4aa7ff5514d06ce2dfab65455a7965d45bedf6fa7b72eab194790c",
+      "archive_sha256": "d4bbf979b628bc6990b0e3d0fce9a0cb890eecb86dc2b93fa0baa7aac2a68173",
+      "faithful_meanings": {
+        "numerator": 469,
+        "denominator": 794,
+        "percent": 59.068010075566754,
+        "declared_total": 1565,
+        "reference_unknown": 771
+      },
+      "coverage": {
+        "numerator": 366,
+        "denominator": 375,
+        "percent": 97.6
+      }
+    },
+    {
+      "mode": "archive",
+      "model": "caption-stock",
+      "seed": 20261210,
+      "passage_count": 423,
+      "harness": "plain",
+      "transcript": "nano-gpu-fluent",
+      "demo_commit": "9152115e20ebf0b023696d040fabff1260a7d051",
+      "meaning_scorer": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+        "model_safetensors_sha256": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa",
+        "contract_sha256": "fc818120f50bac00904484e50c881870880563235ccceee890ba3040d67a1c7b",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.24.1",
+        "device": "cpu"
+      },
+      "evaluator_index_sha256": "bfbb8ccc5f4aa7ff5514d06ce2dfab65455a7965d45bedf6fa7b72eab194790c",
+      "archive_sha256": "a3286dd645f4497f979ea22f79f32c8744ada629b57553b7bb98de1a3e83cd26",
+      "faithful_meanings": {
+        "numerator": 38,
+        "denominator": 794,
+        "percent": 4.785894206549118,
+        "declared_total": 1565,
+        "reference_unknown": 771
+      },
+      "coverage": {
+        "numerator": 25,
+        "denominator": 375,
+        "percent": 6.666666666666667
+      }
+    },
+    {
+      "mode": "archive",
+      "model": "caption-adapter",
+      "seed": 20261210,
+      "passage_count": 423,
+      "harness": "plain",
+      "transcript": "nano-gpu-fluent",
+      "demo_commit": "9152115e20ebf0b023696d040fabff1260a7d051",
+      "meaning_scorer": {
+        "model": "cross-encoder/nli-deberta-v3-base",
+        "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+        "model_safetensors_sha256": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa",
+        "contract_sha256": "fc818120f50bac00904484e50c881870880563235ccceee890ba3040d67a1c7b",
+        "torch": "2.11.0+cu130",
+        "transformers": "5.24.1",
+        "device": "cpu"
+      },
+      "evaluator_index_sha256": "bfbb8ccc5f4aa7ff5514d06ce2dfab65455a7965d45bedf6fa7b72eab194790c",
+      "archive_sha256": "73ca627a6cc4ec550727301ab8a3d6899e1433a7a4a9cd8c587d8cda8e880509",
+      "faithful_meanings": {
+        "numerator": 461,
+        "denominator": 794,
+        "percent": 58.060453400503775,
+        "declared_total": 1565,
+        "reference_unknown": 771
+      },
+      "coverage": {
+        "numerator": 367,
+        "denominator": 375,
+        "percent": 97.86666666666666
+      }
+    }
+  ],
+  "means_by_alias": {
+    "caption-stock": {
+      "faithful_meanings": {
+        "mean_numerator": 39.333333333333336,
+        "denominator": 794,
+        "mean_percent": 4.953820319059614
+      },
+      "coverage": {
+        "mean_numerator": 27.666666666666668,
+        "denominator": 375,
+        "mean_percent": 7.377777777777778
+      }
+    },
+    "caption-adapter": {
+      "faithful_meanings": {
+        "mean_numerator": 465,
+        "denominator": 794,
+        "mean_percent": 58.56423173803527
+      },
+      "coverage": {
+        "mean_numerator": 366,
+        "denominator": 375,
+        "mean_percent": 97.6
+      }
+    }
+  }
+}

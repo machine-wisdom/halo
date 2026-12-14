@@ -1,0 +1,18 @@
+{
+  "minimum_anchor_words": 3,
+  "max_seed_identities": 12,
+  "announcement_following_words": 7,
+  "phrases": {
+    "quran": [
+      "قال الله عز وجل",
+      "قال الله تعالى",
+      "يقول الله تعالى",
+      "يقول الله عز وجل"
+    ],
+    "hadith": [
+      "قال رسول الله",
+      "عن رسول الله"
+    ]
+  },
+  "quran_edge_minimum_anchor_words": 6
+}
