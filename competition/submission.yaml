@@ -95,7 +95,7 @@ finetune:
     - "Baseten: zai-org/GLM-5.4"
   eval_command: "python3 evaluation/eval.py --model caption-stock --seed 20261208"
   eval_data: "https://huggingface.co/datasets/younos/Naql-Halo-Dataset/tree/2ca5820b495272d1516933cb22ed44167d2fb65a/evaluation/data"
-  post: ""
+  post: "https://x.com/machine_wisdom/status/2132347073039413357"
 partner:
   used: "Baseten served reference authors and reviewers for 119 of 120 consumed commentary windows with verified attribution. One remains unresolved. Modal hosted the fit on two H200s for 6319 trainer seconds, three paired single-H200 workers over 42 minutes 6 seconds of app wall time, and a separate L40S demo with Nano. See recipe/worker/training/qwen9b_grpo_fit.py and evaluation/demo_gpu.py."
   url: "https://machine-wisdom.ai/naql-llm/demo/"
